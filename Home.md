@@ -1,4 +1,5 @@
-# Joy Programming Language - Manfred von Thun (2001)
+# Introduction to the Joy Programming Language
+## Manfred von Thun (2001)
 _by Manfred von Thun_ This paper describes a conditional term rewriting system for Joy based on the two constructors concatenation and quotation. A _rewriting system_ consists of a set of syntactic rules for performing replacements on certain suitable entities. The best known such system is the one we learnt at school for evaluating arithmetic expressions. Any programming language can be given a rewriting system, but for Joy it is particularly simple. The basic binary rewriting relation will be written in infix notation as `=>`, pronounced "can be rewritten as". The following are some sample rules for the <kbd>+</kbd> operator, the <kbd><</kbd> predicate and the <kbd>dip</kbd> combinator.
 
 <pre>        2  3  +   =>   5
